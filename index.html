@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Tienda del Fútbol</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>La Tienda del Fútbol</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="pages/contacto.html">Contacto</a>
+            <a href="#" id="boton-mini-carrito">Carrito</a>
+        </nav>
+        <div id="mini-carrito" hidden>
+            <button id="cerrar-mini-carrito" class="cerrar-mini-carrito">×</button>
+            <h3>Mi carrito</h3>
+
+            <div id="contenido-mini-carrito"></div>
+
+            <p id="total-mini-carrito">Total: $0</p>
+
+            <a href="pages/carrito.html">Ver carrito completo</a>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Productos</h2>
+
+            <div class="filtros-productos">
+
+    <div class="buscador">
+        <span>🔍</span>
+        <input type="text" id="buscador-productos" placeholder="Buscar camiseta o equipo...">
+    </div>
+
+    <div class="categorias">
+        <button class="filtro activo" data-categoria="todos">Todas</button>
+        <button class="filtro" data-categoria="nacionales">Nacionales</button>
+        <button class="filtro" data-categoria="europeas">Europeas</button>
+        <button class="filtro" data-categoria="internacionales">Internacionales</button>
+    </div>
+    
+
+    <div class="productos" id="contenedor-productos"></div>
+
+    </section>
+        </section>
+</main>
+    <footer>
+        <p>La Tienda del Futbol</p>
+    </footer>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "Camiseta de Boca Juniors",
+        "categoria": "nacionales",
+        "descripcion": "Camisetas Nacionales",
+        "precio": 150000,
+        "imagen": "img/boca-delante.png",
+        "imagenReverso": "img/boca-atras.png"
+    },
+    {
+        "id": 2,
+        "nombre": "Camiseta de River Plate",
+        "categoria":"nacionales",
+        "descripcion": "Camisetas Nacionales",
+        "precio": 150000,
+        "imagen": "img/river-delante.png",
+        "imagenReverso": "img/river-atras.png"
+    },
+    {
+        "id": 3,
+        "nombre": "Camiseta de Independiente",
+        "categoria":"nacionales",
+        "descripcion": "Camisetas Nacionales",
+        "precio": 140000,
+        "imagen": "img/rojo-delante.png",
+        "imagenReverso": "img/rojo-atras.png"
+    },
+    {
+        "id": 4,
+        "nombre": "Camiseta de Racing Club",
+        "categoria":"nacionales",
+        "descripcion": "Camisetas Nacionales",
+        "precio": 140000,
+        "imagen": "img/racing-delante.png",
+        "imagenReverso": "img/racing-atras.png"
+    },
+    {
+        "id": 5,
+        "nombre": "Camiseta de San Lorenzo",
+        "categoria":"nacionales",
+        "descripcion": "Camisetas Nacionales",
+        "precio": 130000,
+        "imagen": "img/sanlo-delante.png",
+        "imagenReverso": "img/sanlo-atras.png"
+    },
+    {
+        "id": 6,
+        "nombre": "Camiseta del Real Madrid",
+        "categoria":"europeas",
+        "descripcion": "Camisetas Europeas",
+        "precio": 170000,
+        "imagen": "img/madrid-delante.png",
+        "imagenReverso": "img/madrid-atras.png"
+    },
+    {
+        "id": 7,
+        "nombre": "Camiseta del Barcelona",
+        "categoria":"europeas",
+        "descripcion": "Camisetas Europeas",
+        "precio": 170000,
+        "imagen": "img/barsa-delante.png",
+        "imagenReverso": "img/barsa-atras.png"
+    },
+    {
+        "id": 8,
+        "nombre": "Camiseta del Manchester City",
+        "categoria":"europeas",
+        "descripcion": "Camisetas Europeas",
+        "precio": 160000,
+        "imagen": "img/city-delante.png",
+        "imagenReverso": "img/city-atras.png"
+    },
+    {
+        "id": 9,
+        "nombre": "Camiseta del PSG",
+        "categoria":"europeas",
+        "descripcion": "Camisetas Europeas",
+        "precio": 160000,
+        "imagen": "img/psg-delante.png",
+        "imagenReverso": "img/psg-atras.png"
+    },
+    {
+        "id": 10,
+        "nombre": "Camiseta del Inter de Milán",
+        "categoria":"europeas",
+        "descripcion": "Camisetas Europeas",
+        "precio": 160000,
+        "imagen": "img/inter-delante.png",
+        "imagenReverso": "img/inter-atras.png"
+    },
+    {
+        "id": 11,
+        "nombre": "Camiseta de Argentina",
+        "categoria":"internacionales",
+        "descripcion": "Camisetas Internacionales",
+        "precio": 170000,
+        "imagen": "img/arg-delante.png",
+        "imagenReverso": "img/arg-atras.png"
+    },
+    {
+        "id": 12,
+        "nombre": "Camiseta de Brasil",
+        "categoria":"internacionales",
+        "descripcion": "Camisetas Internacionales",
+        "precio": 160000,
+        "imagen": "img/br-delante.png",
+        "imagenReverso": "img/br-atras.png"
+    },
+    {
+        "id": 13,
+        "nombre": "Camiseta de Francia",
+        "categoria":"internacionales",
+        "descripcion": "Camisetas Internacionales",
+        "precio": 160000,
+        "imagen": "img/franc-delante.png",
+        "imagenReverso": "img/franc-atras.png"
+    },
+    {
+        "id": 14,
+        "nombre": "Camiseta de Alemania",
+        "categoria":"internacionales",
+        "descripcion": "Camisetas Internacionales",
+        "precio": 160000,
+        "imagen": "img/ale-delante.png",
+        "imagenReverso": "img/ale-atras.png"
+    },
+    {
+        "id": 15,
+        "nombre": "Camiseta de Portugal",
+        "categoria":"internacionales",
+        "descripcion": "Camisetas Internacionales",
+        "precio": 160000,
+        "imagen": "img/por-delante.png",
+        "imagenReverso": "img/por-atras.png"
+    }
+]
